@@ -114,3 +114,4 @@ def delete_user(user_id: str):
         raise
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
+
