@@ -1,14 +1,14 @@
 from fastapi import APIRouter, HTTPException, status, Response
 from typing import List
 
-# esquemas nuevos (asegúrate de haberlos creado en schema/user_schema.py)
+# esquemas nuevos importados
 from schema.user_schema import (
     UserCreateSchema,
     UserUpdateSchema,
     UserResponseSchema,
 )
 
-# importar engine desde config.db (no usar conn global)
+# importar engine desde config.db 
 from config.db import engine
 from model.users import users
 from sqlalchemy import insert, update, delete, select

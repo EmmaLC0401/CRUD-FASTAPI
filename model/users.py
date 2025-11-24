@@ -9,5 +9,5 @@ users = Table("users", meta_data,
               Column("username", String(255), nullable=False),
               Column("password", String(255), nullable=False))
 
-#ejecutar tabla
+#ejecutar tabla en mysql
 meta_data.create_all(engine)
